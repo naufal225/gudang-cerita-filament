@@ -1,0 +1,7 @@
+CREATE TABLE employees (
+    id INT GENERATEd ALWAYS AS IDENTITY PRIMARY KEY,
+    name VARCHAR(200) NOT NULL,
+    leave_balances INT NOT NULL DEFAULT 20 CHECK (leave_balances >= 0),
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
